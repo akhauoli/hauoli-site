@@ -1,6 +1,6 @@
 # hauoli-site 履歴（終わったこと・やめたこと）
 
-書式: 日付｜終わったこと・やめたこと｜理由（出典）。現在地は docs/plan.md、決めたことは CLAUDE.md の台帳。
+書式: 日付｜終わったこと・やめたこと｜理由（出典）。現在地は docs/plan.md、決めたことは docs/decisions.md の台帳。
 
 - 2026-07-14｜サイトを作り始めた（Initial commit）｜会社の顔と、問い合わせ・広告計測・ブログの入口を1か所に持つため（git log）
 - 2026-09-21｜ブログ /blog を公開（main 3d72e4d）。記事の正本は content/blog/*.md、アイキャッチは satori+resvg のビルド時生成｜AI 画像生成でなく静的生成が確定方針（memory/project_hauoli_site.md）
