@@ -218,9 +218,8 @@ img { max-width: 100%; display: block; }
 .hero-eyebrow {
   font-size: 0.73rem;
   font-weight: 500;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--c-text-dim);
+  letter-spacing: 0.1em;
+  color: var(--c-accent-light);
   margin-bottom: 40px;
 }
 .hero-vision {
@@ -237,23 +236,17 @@ img { max-width: 100%; display: block; }
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: column;
   gap: 16px;
   margin-bottom: 52px;
-  flex-wrap: wrap;
 }
-.hero-elevate {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.2rem;
-  color: var(--c-accent-light);
-  letter-spacing: 0.08em;
-}
-.hero-dash { color: var(--c-text-dim); }
 .hero-sub {
   font-size: 0.93rem;
+  line-height: 2;
   letter-spacing: 0.1em;
   color: var(--c-text-dim);
 }
+.hero-motto { color: var(--c-text-light); }
 .hero-cta {
   display: inline-flex;
   align-items: center;
@@ -947,7 +940,7 @@ img { max-width: 100%; display: block; }
   .mvv-values-grid { grid-template-columns: repeat(3, 1fr); }
 }
 @media (max-width: 640px) {
-  /* 「自分にしか描けない」(9文字)が iPhone 幅で1行に収まるサイズ */
+  /* 見出しの1行（9文字まで）が iPhone 幅で1行に収まるサイズ */
   .hero-vision { font-size: clamp(1.9rem, 9.2vw, 2.4rem); }
   .nav { padding: 20px 20px; }
   .nav--scrolled { padding: 14px 20px; }
