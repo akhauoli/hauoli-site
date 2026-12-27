@@ -272,10 +272,10 @@
 .sg-plan-items li { font-size: 0.84rem; line-height: 1.6; padding-left: 16px; position: relative; }
 .sg-plan-items li::before { content: ''; position: absolute; left: 0; top: 0.78em; width: 7px; height: 1px; background: var(--c-accent); }
 
-/* オプション（広告運用・LP・KAYOI） */
+/* オプション（広告運用・LP） */
 .sg-options { margin-top: 40px; }
 .sg-options-label { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.14em; color: #A86F2A; margin-bottom: 14px; }
-.sg-options-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+.sg-options-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 .sg-option { background: var(--sg-warm-card); border: 1px solid var(--c-border-light); padding: 20px 20px 22px; display: flex; flex-direction: column; gap: 6px; }
 .sg-option-name { font-weight: 600; font-size: 0.92rem; }
 .sg-option-price { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; }

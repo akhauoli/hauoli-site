@@ -8,7 +8,8 @@ import './guide.css'
 // Service Guide（/service-guide）。商談後にURLを送る・サイト訪問者がサービスを理解するための正本。
 // 元は Artifact「Hau'oli growth — 月次CMOパッケージ」(10ページ)。構成はそのまま、表現と実績の主体を修正して昇格。
 // 2026-10-22 料金を改定: 入口は「GROWTHパートナー」月20万〜（1ブランドごと）、上の段が「外部CMO」月50万〜。
-// CMO の名前は上の段に取っておく。広告運用・LP・KAYOI はどのプランにも足せるオプション（台帳 akki-hq memory/decisions/hauoli-cmo.md）。
+// CMO の名前は上の段に取っておく。広告運用・LP はどのプランにも足せるオプション（台帳 akki-hq memory/decisions/hauoli-cmo.md）。
+// 2026-12-27 LP は制作費なし・利用料 1枚 月¥3,000 に。KAYOI は止めているので料金の欄から外した。
 // 実績数字は「代表・小林顕人の累計実績」。根拠を確認できない数字（平均継続期間・累計広告運用額）は載せない。
 
 export const GUIDE_TITLE = "Service Guide｜GROWTHパートナー・外部CMO｜Hau'oli growth"
@@ -111,8 +112,7 @@ const PLANS = [
 // どのプランにも足せるもの。広告運用だけの契約は受けない
 const OPTIONS = [
   { name: '広告運用', price: '広告費の20%', sub: '最低 ¥10万 / 月', text: 'Meta・TikTok などの運用。GROWTHパートナー・外部CMOとセットでのみ承ります。' },
-  { name: 'LP利用料', price: '¥3,000', sub: '1枚 / 月', text: '制作費は無料。料金は公開した月からで、差し替え・修正も込みです。今お持ちのLPを改善する時も、こちらで作り直します。ご契約期間中のご利用です。' },
-  { name: 'KAYOI', price: '¥10,000', sub: '1店舗 / 月', text: '予約・顧客・成約までを1つにつなぐ、店舗の成長の仕組み。' },
+  { name: 'LP利用料', price: '¥3,000', sub: '1枚 / 月', text: '制作は無料です。外部CMOとして制作させていただきます。料金は公開した月からで、差し替え・修正も込みです。今お持ちのLPを改善する時も、こちらで作り直します。ご契約期間中のご利用です。' },
 ]
 
 const STEPS = [
