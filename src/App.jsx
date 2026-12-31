@@ -253,17 +253,17 @@ function Hero() {
         ))}
       </div>
       <div className="hero-content">
-        <p className="hero-eyebrow">Hau'oli growth</p>
+        <Budou as="p" className="hero-eyebrow">整骨院・美容サロンなど、予約で来てもらうお店の外部CMO</Budou>
         <Budou as="h1" className="hero-vision">
-          自分にしか描けない<br />人生を自分らしく
+          集客から<br />お店の中まで
         </Budou>
         <div className="hero-tagline">
-          <span className="hero-elevate">Elevate</span>
-          <span className="hero-dash">—</span>
-          <Budou className="hero-sub">その熱を、高みへ</Budou>
+          <Budou as="p" className="hero-sub">広告でお客さんを呼ぶだけでなく、来てからの業務フローまで直します。</Budou>
+          <Budou as="p" className="hero-sub">社長が思い描いているものを叶えるために、スタッフの皆さんと一緒に1つずつ進めていきます。</Budou>
+          <Budou as="p" className="hero-sub hero-motto">モットーは「いつか、居なくなる」。</Budou>
         </div>
         <a href="#contact" className="hero-cta" onClick={() => track('cta_click', { location: 'hero' })}>
-          相談してみる
+          整理できていなくても、相談する
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
             <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
           </svg>
