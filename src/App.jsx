@@ -277,6 +277,26 @@ function Hero() {
   )
 }
 
+// 一番上のすぐ下。頼むと社内に何が残るか（広告費の目安つき）
+function Inhouse() {
+  const [ref, inView] = useInView()
+  return (
+    <section id="inhouse" className="section whatwedo">
+      <div className={`section-inner whatwedo-inner reveal${inView ? ' in-view' : ''}`} ref={ref}>
+        <div className="whatwedo-head">
+          <p className="section-label">In-house</p>
+          <Budou as="h2" className="whatwedo-heading">社内に、マーケティングの力を残す。</Budou>
+        </div>
+        <div className="whatwedo-body">
+          <Budou as="p">社内にマーケティングの力がつくと、日々の会議の質が上がります。それが、これからの成長の底力になります。</Budou>
+          <Budou as="p">広告費が月100万円を超えているなら、インハウス運用（広告を社内で回すこと）を検討していい規模だと考えています。これから店を増やすなら、社内で回せることは強みになります。</Budou>
+          <Budou as="p">月200万円なら、まず一度やってみる価値があります。伴走しますので、安心してください。</Budou>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function WhatWeDo() {
   const [ref, inView] = useInView()
   return (
@@ -590,6 +610,7 @@ function Home() {
   return (
     <main>
       <Hero />
+      <Inhouse />
       <WhatWeDo />
       <Concept />
       <Services />
